@@ -76,6 +76,8 @@ str()
 float()
 
 ### [String Methods](https://docs.python.org/2.5/lib/string-methods.html) 
+String methods are functions that work on strings in the form of `some_string.<func_name>(args)`
+
 find
 isalnum()
 Return true if all characters in the string are alphanumeric and there is at least one character, false otherwise.
