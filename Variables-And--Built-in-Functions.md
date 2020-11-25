@@ -63,9 +63,12 @@ a = [1,'1',b, "", ["lal"]]
 ## Built-in Functions
 ### General 
 print()
+
 len()
+
 type()
-intput()
+
+intput("some string to print") - Asks for users input, returns a string. Argument - string to be printed
 
 ### Casting
 int()
