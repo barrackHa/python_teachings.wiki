@@ -1,9 +1,9 @@
-# Variables And Built-in Functions From The Python Standard Library
+# Variables And Built-in Functions From [The Python Standard Library](https://docs.python.org/3/library/stdtypes.html)
 
 ## Variables
 ### Int
 Integers are natural numbers with or without a minus sign before them (whole numbers): minus infinity,....,-2,-1,0,1,2,...,infinity.  
-`n = 10` initializes a variable of type "int". Note "=" is the initialization operator saying "initialize variable n as int with value 10".  
+`n = 10` initializes a variable of type "int". Note "=" is the initialization or assignment operator saying "assign variable n as int with value 10".  
 On integers we have all the arithmetical functions (`+,-,*,/,//,pow,==`) defined as expected. for example:
 ```python
 a = 1     
@@ -13,9 +13,55 @@ a-b # returns -1
 a*b # returns 2
 a == b # "Meaning is a equals b?". returns False but we need to learn about boolean types first 
 ```
+More on common mathematical operations [found here](https://www.w3schools.com/python/gloss_python_arithmetic_operators.asp)
 
-### float
+### Float
 Floats are real numbers, for example 1.0, -2.77777, 3.141 and basically any number you can think of. 
+More on common mathematical operations [found here](https://www.w3schools.com/python/gloss_python_arithmetic_operators.asp)
 
+More on [numbers in python](https://www.youtube.com/watch?v=khKv-8q7YmY&ab_channel=CoreySchafer)
 ### Str 
-Strings are 
+Strings are representation of alphabet, numbers and symbols. Basically what we think of as writing. Strings are defined using single quotes, double quotes or 3 times double quotes. The quotes must be placed at the start and end of text in order to define a string.
+```python
+a = 'i am a string )(*@'
+b = "i am also a string 123"
+c = """
+I 
+am
+a 
+multi-line
+string
+"""
+```
+Behind the scenes, strings are represented as tables of symbols. The table's cells are numbered starting 0. for example:
+The string `"abc3"` is refereed to as  "'a' in cell number 0, 'b' in cell number 1, 'c' in cell number 2 and '3' in cell number 3".
+
+#### String slices
+After we realize how strings are built we can use it to "get into" them. Square brackets (`[]`) allow us to indicate which Indices we want. for example:
+```
+my_text = 'abcd' # a is var of type str containing the letters a,...,d
+my_text[0]  # representing the index 0 in string named my_text. I.E the character 'a'
+my_text[1:] # representing the indices 1 to end in string named my_text. I.E the characters 'bcd' 
+my_text[1:3] # representing the indices 1 to 3 (not including) in string named my_text. I.E the characters 'bc'
+my_text[:2] # representing the indices 0 to 2 (not including) in string named my_text. I.E the characters 'ab'  
+```      
+The "formula" we use is `name_of_var[index]` or, for slices - `name_of_var[start index : end index]`. When we leave out "start index" or "end index" we mean start at the beginning or end at the end respectively.      
+More on string slicing and indices can [be found here](https://www.digitalocean.com/community/tutorials/how-to-index-and-slice-strings-in-python-3).    
+
+### Bool
+Boolean variables are named after the mathematical field of Boolean Logics. The can only have 2 values - `True` or `False`.
+
+###List
+A list is a python object that lists any number of python 
+         
+## Built-in Functions
+
+*** 
+
+## Exercise
+
+1. Write a program that assigns a var of each type you know. Print the var content and its type.
+2. Write a program that prompts the user for some text. Print the text.
+3. Following #2, print the length of the text. 
+4. 
+
