@@ -51,11 +51,24 @@ More on string slicing and indices can [be found here](https://www.digitalocean.
 ### Bool
 Boolean variables are named after the mathematical field of Boolean Logics. The can only have 2 values - `True` or `False`.
 
-###List
+### List
 A list is a python object that lists any number of python 
          
 ## Built-in Functions
+### General 
+print()
+len()
+intput()
 
+### Casting
+int()
+str()
+float()
+
+### [String Methods](https://docs.python.org/2.5/lib/string-methods.html) 
+
+#### [String Formatting](https://docs.python.org/2.5/lib/typesseq-strings.html) 
+'some string {}'.format()
 *** 
 
 ## Exercise
@@ -63,5 +76,7 @@ A list is a python object that lists any number of python
 1. Write a program that assigns a var of each type you know. Print the var content and its type.
 2. Write a program that prompts the user for some text. Print the text.
 3. Following #2, print the length of the text. 
-4. 
+4. Following #2, print the first half (round down if needed) of the text. Print the rest of the string in a new line.
+5. Write a program that prompts the user for the dimensions of a rectangle. Print the area of said rectangle. 
+6. 
 
