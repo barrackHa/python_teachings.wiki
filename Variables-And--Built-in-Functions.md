@@ -50,14 +50,21 @@ More on string slicing and indices can [be found here](https://www.digitalocean.
 
 ### Bool
 Boolean variables are named after the mathematical field of Boolean Logics. The can only have 2 values - `True` or `False`.
+Numerical comparison operators.
+String logical operators.
 
 ### List
-A list is a python object that lists any number of python 
+A list is a python object that lists any number of python types. list is defined by "[" and "]".
+For example:
+```python
+a = [1,'1',b, "", ["lal"]]
+```  
          
 ## Built-in Functions
 ### General 
 print()
 len()
+type()
 intput()
 
 ### Casting
@@ -66,9 +73,39 @@ str()
 float()
 
 ### [String Methods](https://docs.python.org/2.5/lib/string-methods.html) 
+find
+isalnum()
+Return true if all characters in the string are alphanumeric and there is at least one character, false otherwise.
+For 8-bit strings, this method is locale-dependent.
 
+isalpha()
+Return true if all characters in the string are alphabetic and there is at least one character, false otherwise.
+For 8-bit strings, this method is locale-dependent.
+
+isdigit()
+Return true if all characters in the string are digits and there is at least one character, false otherwise.
+For 8-bit strings, this method is locale-dependent.
+
+islower()
+Return true if all cased characters in the string are lowercase and there is at least one cased character, false otherwise.
+For 8-bit strings, this method is locale-dependent.
+
+isspace()
+Return true if there are only whitespace characters in the string and there is at least one character, false otherwise.
+
+lower()
+Return a copy of the string converted to lowercase.
+
+replace(old, new)
+Return a copy of the string with all occurrences of substring old replaced by new.
+
+rfind()
+
+split()
 #### [String Formatting](https://docs.python.org/2.5/lib/typesseq-strings.html) 
 'some string {}'.format()
+
+### List Methods
 *** 
 
 ## Exercise
