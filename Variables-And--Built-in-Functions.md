@@ -49,9 +49,42 @@ The "formula" we use is `name_of_var[index]` or, for slices - `name_of_var[start
 More on string slicing and indices can [be found here](https://www.digitalocean.com/community/tutorials/how-to-index-and-slice-strings-in-python-3).    
 
 ### Bool
-Boolean variables are named after the mathematical field of Boolean Logics. The can only have 2 values - `True` or `False`.
-Numerical comparison operators.
-String logical operators.
+Boolean variables are named after the mathematical field of Boolean Logics. The boolean vars can only have 2 values - `True` or `False`. In python there are a number of [boolean operators](https://www.digitalocean.com/community/tutorials/understanding-boolean-logic-in-python-3)
+
+We can ask boolean questions about numeric types using the [Numeric Comparison Operators](https://www.tutorialspoint.com/python/comparison_operators_example.htm): `<, <=, >, >=, ==, !=`.
+
+We can ask if something is `in` something else. For example:
+```python
+'a' in 'abc' # is true
+'a' in 'bcd' # is false
+```
+
+we can ask if something `is` something else. For example:
+```python
+a = 1 # assign 1 into var named a
+a is 1 # True
+```
+We can use the `OR, AND, NOT` boolean operators to make boolean expressions. The tables bellow explain how that works. 
+
+| A  | B  | OR (\|) 
+|---|---|---
+| True  | False |  True 
+| True  | True | True
+| False | True  | True
+| False | False  | False
+
+| A  | B  | AND (&)
+|---|---|---
+| True  | True |  False 
+| True  | False | True
+| False | True  | True
+| False | False  | False
+
+| A  | NOT (!) 
+|---|---
+| True  | False  
+| False  | True
+
 
 ### List
 A list is a python object that lists any number of python types. list is defined by "[" and "]".
@@ -78,7 +111,7 @@ float()
 ### [String Methods](https://docs.python.org/2.5/lib/string-methods.html) 
 String methods are functions that work on strings in the form of `some_string.<func_name>(args)`
 
-find
+`find()`
 isalnum()
 Return true if all characters in the string are alphanumeric and there is at least one character, false otherwise.
 For 8-bit strings, this method is locale-dependent.
