@@ -39,11 +39,20 @@ The string `"abc3"` is refereed to as  "'a' in cell number 0, 'b' in cell number
 #### String slices
 After we realize how strings are built we can use it to "get into" them. Square brackets (`[]`) allow us to indicate which Indices we want. for example:
 ```
-my_text = 'abcd' # a is var of type str containing the letters a,...,d
-my_text[0]  # representing the index 0 in string named my_text. I.E the character 'a'
-my_text[1:] # representing the indices 1 to end in string named my_text. I.E the characters 'bcd' 
-my_text[1:3] # representing the indices 1 to 3 (not including) in string named my_text. I.E the characters 'bc'
-my_text[:2] # representing the indices 0 to 2 (not including) in string named my_text. I.E the characters 'ab'  
+my_text = 'abcd' 
+# my_text is var of type str containing the letters a,...,d
+
+my_text[0]  
+# representing the index 0 in string named my_text. I.E the character 'a'
+
+my_text[1:]
+# representing the indices 1 to end in string named my_text. I.E the characters 'bcd' 
+
+my_text[1:3] 
+# representing the indices 1 to 3 (not including) in string named my_text. I.E the characters 'bc'
+
+my_text[:2] 
+# representing the indices 0 to 2 (not including) in string named my_text. I.E the characters 'ab'  
 ```      
 The "formula" we use is `name_of_var[index]` or, for slices - `name_of_var[start index : end index]`. When we leave out "start index" or "end index" we mean start at the beginning or end at the end respectively.      
 More on string slicing and indices can [be found here](https://www.digitalocean.com/community/tutorials/how-to-index-and-slice-strings-in-python-3).    
@@ -105,41 +114,45 @@ intput("some string to print") - Asks for users input, returns a string. Argumen
 
 ### Casting
 int()
+
 str()
+
 float()
 
 ### [String Methods](https://docs.python.org/2.5/lib/string-methods.html) 
 String methods are functions that work on strings in the form of `some_string.<func_name>(args)`
 
 `find()`
-isalnum()
+
+`isalnum()`
 Return true if all characters in the string are alphanumeric and there is at least one character, false otherwise.
 For 8-bit strings, this method is locale-dependent.
 
-isalpha()
+`isalpha()`
 Return true if all characters in the string are alphabetic and there is at least one character, false otherwise.
 For 8-bit strings, this method is locale-dependent.
 
-isdigit()
+`isdigit()`
 Return true if all characters in the string are digits and there is at least one character, false otherwise.
 For 8-bit strings, this method is locale-dependent.
 
-islower()
+`islower()`
 Return true if all cased characters in the string are lowercase and there is at least one cased character, false otherwise.
 For 8-bit strings, this method is locale-dependent.
 
-isspace()
+`isspace()`
 Return true if there are only whitespace characters in the string and there is at least one character, false otherwise.
 
-lower()
+`lower()`
 Return a copy of the string converted to lowercase.
 
-replace(old, new)
+`replace(old, new)`
 Return a copy of the string with all occurrences of substring old replaced by new.
 
-rfind()
+`rfind()`
 
-split()
+`split()`
+
 #### [String Formatting](https://docs.python.org/2.5/lib/typesseq-strings.html) 
 'some string {}'.format()
 
