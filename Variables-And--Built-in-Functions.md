@@ -169,6 +169,9 @@ More Functions can be found at the link provided at the beginning of the section
 8. Write a program that prompts the user for some text. Assume each word is separated by one and only one space and there are no extra spaces at the prefix or suffix of the string. Print the number of words written by the user. 
 9. Same as #8 only now you can't assume anything about the prefix of suffix. I.E. `'   word1 word2   '` could be your input. (Medium)
 10. Write a program that prompts the user for some text. Your task is to find out if the string  contains: alphanumeric characters, alphabetical characters, digits, lowercase and uppercase characters. 
+11. Ask users to solve 3 math equations. Print out True if they answered all 3 correctly. False otherwise.
+12. Same as #11 only now, allow for 1 or 2 mistakes.
+13. Give users 2 sets of equations to solve. At least 2 equations per set. Print True if and only if each set had at least 1 correct answer.   
 
 
 
