@@ -125,7 +125,7 @@ type(1) # outputs <class 'int'>
 * `print()` - Takes any number of python types and outputs them to "stdout" (the screen in most cases).
 * `len()` - Takes a python iterable objects (for example strings and lists) and returns its length. 
 * `type()` - Takes a python object and returns its class name (type). 
-* intput() - Asks for users input, returns a string from "stdin" (keyboard usually). Optional argument - string to be printed.
+* `intput()` - Asks for users input, returns a string from "stdin" (keyboard usually). Optional argument - string to be printed.
 
 ### Casting
 [Casting](https://www.w3schools.com/python/python_casting.asp) is the conversion of one object type to another. May fail, depending on what's being casted.
