@@ -57,6 +57,10 @@ my_text[:2]
 The "formula" we use is `name_of_var[index]` or, for slices - `name_of_var[start index : end index]`. When we leave out "start index" or "end index" we mean start at the beginning or end at the end respectively.      
 More on string slicing and indices can [be found here](https://www.digitalocean.com/community/tutorials/how-to-index-and-slice-strings-in-python-3).    
 
+#### String Operations
+* String Concatenation - adding two or more strings - `'a' + 'b'` will return a new string `'ab'`.
+* String Multiplication - Adding the same string to itself - `'a' * 3` will return a new string `'aaa'`.
+
 ### Bool
 Boolean variables are named after the mathematical field of Boolean Logics. The boolean vars can only have 2 values - `True` or `False`. In python there are a number of [boolean operators](https://www.digitalocean.com/community/tutorials/understanding-boolean-logic-in-python-3)
 
@@ -129,42 +133,26 @@ type(1) # outputs <class 'int'>
 * `str()` - Returns a str type.
 * `float()` - Returns a float type.
 
-### [String Methods](https://docs.python.org/2.5/lib/string-methods.html) 
-String methods are functions that work on strings in the form of `some_string.<func_name>(args)`
+### String Methods
+[String methods](https://docs.python.org/2.5/lib/string-methods.html)  are functions that work on strings in the form of `<some_string>.__function_(method)_Name__(<args>)`. For example:
+```python
+'abc'.find('bc')
+```
 
-`find()`
+* `find(sub)` - Return the lowest index in the string where substring sub is found. Return -1 if sub is not found.
+* `isalnum()` - Return true if all characters in the string are alphanumeric and there is at least one character, false otherwise.
+* `isalpha()` - Return true if all characters in the string are alphabetic and there is at least one character, false otherwise.
+* `isdigit()` - Return true if all characters in the string are digits and there is at least one character, false otherwise.
+* `islower()` - Return true if all cased characters in the string are lowercase and there is at least one cased character, false otherwise.
+* `isspace()` - Return true if there are only whitespace characters in the string and there is at least one character, false otherwise.
+* `lower()` - Return a copy of the string converted to lowercase.
+* `replace(old, new)` - Return a copy of the string with all occurrences of substring old replaced by new.
+* `rfind(sub)` - Return the highest index in the string where substring sub is found. Return -1 on failure.
 
-`isalnum()`
-Return true if all characters in the string are alphanumeric and there is at least one character, false otherwise.
-For 8-bit strings, this method is locale-dependent.
-
-`isalpha()`
-Return true if all characters in the string are alphabetic and there is at least one character, false otherwise.
-For 8-bit strings, this method is locale-dependent.
-
-`isdigit()`
-Return true if all characters in the string are digits and there is at least one character, false otherwise.
-For 8-bit strings, this method is locale-dependent.
-
-`islower()`
-Return true if all cased characters in the string are lowercase and there is at least one cased character, false otherwise.
-For 8-bit strings, this method is locale-dependent.
-
-`isspace()`
-Return true if there are only whitespace characters in the string and there is at least one character, false otherwise.
-
-`lower()`
-Return a copy of the string converted to lowercase.
-
-`replace(old, new)`
-Return a copy of the string with all occurrences of substring old replaced by new.
-
-`rfind()`
-
-`split()`
+More Functions can be found at the link provided at the beginning of the section. It's easier to understand how to use a function by asking google for examples to a specific function. For example, if we're looking to break down a string into a list by certain markers, we can find the split function in the link and then google for "python 3 string split example" (some functions behave differently in different python versions).     
 
 #### [String Formatting](https://docs.python.org/2.5/lib/typesseq-strings.html) 
-'some string {}'.format()
+`'some string {}'.format(<format args>)`
 
 ### List Methods
 *** 
@@ -176,5 +164,12 @@ Return a copy of the string with all occurrences of substring old replaced by ne
 3. Following #2, print the length of the text. 
 4. Following #2, print the first half (round down if needed) of the text. Print the rest of the string in a new line.
 5. Write a program that prompts the user for the dimensions of a rectangle. Print the area of said rectangle. 
-6. 
+6. Write a program that prompts the user for the temperature in celsius. Print it in fahrenheit.
+7. Write a program that prompts the user for their full name. Print a hello message with the name in upper case letters. This will require help from the internet.
+8. Write a program that prompts the user for some text. Assume each word is separated by one and only one space and there are no extra spaces at the prefix or suffix of the string. Print the number of words written by the user. 
+9. Same as #8 only now you can't assume anything about the prefix of suffix. I.E. `'   word1 word2   '` could be your input.
+10. Write a program that prompts the user for some text. Your task is to find out if the string  contains: alphanumeric characters, alphabetical characters, digits, lowercase and uppercase characters.
+11. 
+
+
 
