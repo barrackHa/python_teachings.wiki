@@ -115,23 +115,19 @@ type(1) # outputs <class 'int'>
 # outputs 0 as the first index of 1 in '123'
 # find is a string methods
 ```
-* There is much more to say about functions! This will be discussed on the chapters about functions and about classes and even then it will not be the end. What's discussed here is meant to give us just the minimal confidence to star using functions.   
+* There is much more to say about functions! This will be discussed on the chapters about functions and about classes and even then, it will not be the end. What's discussed here is meant to give us just the minimal confidence to start using functions.   
 
 ### General 
-print()
-
-len()
-
-type()
-
-intput("some string to print") - Asks for users input, returns a string. Argument - string to be printed
+* `print()` - Takes any number of python types and outputs them to "stdout" (the screen in most cases).
+* `len()` - Takes a python iterable objects (for example strings and lists) and returns its length. 
+* `type()` - Takes a python object and returns its class name (type). 
+* intput() - Asks for users input, returns a string from "stdin" (keyboard usually). Optional argument - string to be printed.
 
 ### Casting
-int()
-
-str()
-
-float()
+[Casting](https://www.w3schools.com/python/python_casting.asp) is the conversion of one object type to another. May fail, depending on what's being casted.
+* `int()` - Returns an int type.
+* `str()` - Returns a str type.
+* `float()` - Returns a float type.
 
 ### [String Methods](https://docs.python.org/2.5/lib/string-methods.html) 
 String methods are functions that work on strings in the form of `some_string.<func_name>(args)`
