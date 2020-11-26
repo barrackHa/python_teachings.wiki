@@ -167,9 +167,8 @@ More Functions can be found at the link provided at the beginning of the section
 6. Write a program that prompts the user for the temperature in celsius. Print it in fahrenheit.
 7. Write a program that prompts the user for their full name. Print a hello message with the name in upper case letters. This will require help from the internet.
 8. Write a program that prompts the user for some text. Assume each word is separated by one and only one space and there are no extra spaces at the prefix or suffix of the string. Print the number of words written by the user. 
-9. Same as #8 only now you can't assume anything about the prefix of suffix. I.E. `'   word1 word2   '` could be your input.
-10. Write a program that prompts the user for some text. Your task is to find out if the string  contains: alphanumeric characters, alphabetical characters, digits, lowercase and uppercase characters.
-11. 
+9. Same as #8 only now you can't assume anything about the prefix of suffix. I.E. `'   word1 word2   '` could be your input. (Medium)
+10. Write a program that prompts the user for some text. Your task is to find out if the string  contains: alphanumeric characters, alphabetical characters, digits, lowercase and uppercase characters. 
 
 
 
