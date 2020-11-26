@@ -103,6 +103,20 @@ a = [1,'1',b, "", ["lal"]]
 ```  
          
 ## Built-in Functions
+### Side note about functions -
+* Functions (or methods) are objects that (may) take input (called arguments) and give output (maybe None).
+* Functions are called to operate using the `()` sign. In general we use functions by this "formula" - `__function_Name__(<any_number_of_args>)`. For example:
+```python
+type(1) # outputs <class 'int'>
+```
+* Some functions are bounded to python objects. Those functions are called "Methods". In this case, the "formula" is - `<object>.__function_Name__(<any_number_of_args>)`. For example:
+```python
+'123'.find(1) 
+# outputs 0 as the first index of 1 in '123'
+# find is a string methods
+```
+* There is much more to say about functions! This will be discussed on the chapters about functions and about classes and even then it will not be the end. What's discussed here is meant to give us just the minimal confidence to star using functions.   
+
 ### General 
 print()
 
