@@ -37,7 +37,7 @@ Behind the scenes, strings are represented as tables of symbols. The table's cel
 The string `"abc3"` is refereed to as  "'a' in cell number 0, 'b' in cell number 1, 'c' in cell number 2 and '3' in cell number 3".
 
 #### String slices
-After we realize how strings are built we can use it to "get into" them. Square brackets (`[]`) allow us to indicate which Indices we want. for example:
+After we realize how strings are built we can use it to "get into" them. Square brackets (`[]`) allow us to indicate which indices we want. for example:
 ```
 my_text = 'abcd' 
 # my_text is var of type str containing the letters a,...,d
@@ -100,11 +100,21 @@ We can use the `OR, AND, NOT` boolean operators to make boolean expressions. The
 
 
 ### List
-A list is a python object that lists any number of python types. list is defined by "[" and "]".
+A [list](https://www.programiz.com/python-programming/list) is a python object that lists any number of python types. list is defined by "[" and "]". Just like strings, lists are iterables. They are indexed from 0 to length of the list minus 1 and can be thought of as a table:
+| 0  | 1  | 2 | 3 
+|---|---|---|---|
+| 'a'  | 1 | True | 1.7
+
+
 For example:
+
 ```python
 a = [1,'1',b, "", ["lal"]]
 ```  
+
+Every member of a list can be of a different type as long as this type is recognized by the interpreter. For example, a list can have ints, floats, strings, other lists, custom defined python objects and so on.
+
+Like strings, list members can be accessed using their indices. For example, in the list defined above, `a[0]` is the first entry which is an integer of value 1. `a[1]` is the string `'1'` and `a[-1]` is the last entry in list `a`, containing another list with only 1 entry. Those, `a[-1][-1]` can also be written `a[-1][0]`, `a[4][0]`, or `a[4][-1]` and refers to the string `"lal"`.  
          
 ## Built-in Functions
 ### Side note about functions -
