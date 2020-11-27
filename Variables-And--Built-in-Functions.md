@@ -100,7 +100,7 @@ We can use the `OR, AND, NOT` boolean operators to make boolean expressions. The
 
 
 ### List
-A [list](https://www.programiz.com/python-programming/list) is a python object that lists any number of python types. list is defined by "[" and "]". Just like strings, lists are iterables. They are indexed from 0 to length of the list minus 1 and can be thought of as a table:
+A [list](https://www.programiz.com/python-programming/list) (or Array) is a python object that lists any number of python types sparated by "`,`". list is defined by "[" and "]" in it are comma separated members. Just like strings, lists are iterables. They are indexed from 0 to length of the list minus 1 and can be thought of as a table:
 | 0  | 1  | 2 | 3 
 |---|---|---|---|
 | 'a'  | 1 | True | 1.7
@@ -114,7 +114,20 @@ a = [1,'1',b, "", ["lal"]]
 
 Every member of a list can be of a different type as long as this type is recognized by the interpreter. For example, a list can have ints, floats, strings, other lists, custom defined python objects and so on.
 
-Like strings, list members can be accessed using their indices. For example, in the list defined above, `a[0]` is the first entry which is an integer of value 1. `a[1]` is the string `'1'` and `a[-1]` is the last entry in list `a`, containing another list with only 1 entry. Those, `a[-1][-1]` can also be written `a[-1][0]`, `a[4][0]`, or `a[4][-1]` and refers to the string `"lal"`.  
+#### List Indices And Slices
+
+Like strings, list members can be accessed using their indices. For example, in the list defined above, `a[0]` is the first entry which is an integer of value 1. `a[1]` is the string `'1'` and `a[-1]` is the last entry in list `a`, containing another list with only 1 entry. Those, `a[-1][-1]` can also be written `a[-1][0]`, `a[4][0]`, or `a[4][-1]` and refers to the string `"lal"`. 
+Here is a subtle point - `[` and `]` are used to define lists, are used to access list's members and in the example above is also used to access list's member's member. This makes - `[[1]][0][0]` a legitimate python expression that refers to the integer `1` in the 0 entry of the 0 entry of the list defined. 
+A side note - above we see an example of whats called a nested list or a 2 dimensional (2D) list. 2D list is a list of lists, it can also be thought of as a table. For example `[['a','b'],['b','c']]` can be thought of as:
+|   | 0 | 1 |
+|---|---|---|
+| **0** | a | b |
+| **1** | c | d |
+
+In fact, we can have 3D lists and every D list - multi-dimensional lists. Our minds have trouble thinking about dimensions grater then 3 but the interpreter have no such problems. More about this will be discussed in the loops chapter.
+
+Sublists or subarrays are a part of a list. again, similarly with strings, we use the `[`, `:`, `]` notation to define the slice we want. Please note the slicing notation (`[ <start_index> : <end_index> ]`) should not be confused with the list definition notation (`[1,2,3]`). Again, the indexing works exactly the same as with strings so it'll not be discussed again. 
+
          
 ## Built-in Functions
 ### Side note about functions -
@@ -130,6 +143,7 @@ type(1) # outputs <class 'int'>
 # find is a string methods
 ```
 * There is much more to say about functions! This will be discussed on the chapters about functions and about classes and even then, it will not be the end. What's discussed here is meant to give us just the minimal confidence to start using functions.   
+
 
 ### General 
 * `print()` - Takes any number of python types and outputs them to "stdout" (the screen in most cases).
