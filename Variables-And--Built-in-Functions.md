@@ -114,10 +114,15 @@ a = [1,'1',b, "", ["lal"]]
 
 Every member of a list can be of a different type as long as this type is recognized by the interpreter. For example, a list can have ints, floats, strings, other lists, custom defined python objects and so on.
 
+#### List Operations
+* List Concatenation - adding two or more lists - `['a'] + ['b']` will return a new list `['a','b']`.
+* List Multiplication - Adding the same List to itself - `['a'] * 3` will return a new List `['a','a','a']`.
+
 #### List Indices And Slices
 
 Like strings, list members can be accessed using their indices. For example, in the list defined above, `a[0]` is the first entry which is an integer of value 1. `a[1]` is the string `'1'` and `a[-1]` is the last entry in list `a`, containing another list with only 1 entry. Those, `a[-1][-1]` can also be written `a[-1][0]`, `a[4][0]`, or `a[4][-1]` and refers to the string `"lal"`. 
 Here is a subtle point - `[` and `]` are used to define lists, are used to access list's members and in the example above is also used to access list's member's member. This makes - `[[1]][0][0]` a legitimate python expression that refers to the integer `1` in the 0 entry of the 0 entry of the list defined. 
+
 A side note - above we see an example of whats called a nested list or a 2 dimensional (2D) list. 2D list is a list of lists, it can also be thought of as a table. For example `[['a','b'],['b','c']]` can be thought of as:
 |   | 0 | 1 |
 |---|---|---|
@@ -128,6 +133,21 @@ In fact, we can have 3D lists and every D list - multi-dimensional lists. Our mi
 
 Sublists or subarrays are a part of a list. again, similarly with strings, we use the `[`, `:`, `]` notation to define the slice we want. Please note the slicing notation (`[ <start_index> : <end_index> ]`) should not be confused with the list definition notation (`[1,2,3]`). Again, the indexing works exactly the same as with strings so it'll not be discussed again. 
 
+#### List Mutations
+
+Mutable objects can change their value but keep their id. A list is a mutable object (**unlike** a string). This means we can change the content of a list but still keep the overall reference to it. This functionality could useful but also has potential dangers as the list will be modified for ever. In the future we'll see a similar object type which is not mutable (immutable), then we'll have the option to choose whether we are okay with the risks of mutability or prefer to give up this functionality for better confidence. For example:
+
+```python
+l = [1,2,3,4]
+l[0] = 10 
+# now l is [10,2,3,4]
+l.pop()
+# now l is [10,2,3]
+del l[1]
+# now l is [10,3] 
+```   
+
+More about lists can be found [here](https://docs.python.org/3/tutorial/datastructures.html).
          
 ## Built-in Functions
 ### Side note about functions -
@@ -172,6 +192,8 @@ type(1) # outputs <class 'int'>
 * `lower()` - Return a copy of the string converted to lowercase.
 * `replace(old, new)` - Return a copy of the string with all occurrences of substring old replaced by new.
 * `rfind(sub)` - Return the highest index in the string where substring sub is found. Return -1 on failure.
+* `split()` - Returns a list of substrings which were separated by spaces in the original string. Take a string as an optional argument by which it will split the original string.
+*    
 
 More Functions can be found at the link provided at the beginning of the section. It's easier to understand how to use a function by asking google for examples to a specific function. For example, if we're looking to break down a string into a list by certain markers, we can find the split function in the link and then google for "python 3 string split example" (some functions behave differently in different python versions).     
 
