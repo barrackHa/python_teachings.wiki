@@ -78,5 +78,5 @@ n = 1 if 1>2 else 2
 ```
 
 
-
+More [info](https://realpython.com/python-conditional-statements/).
 
