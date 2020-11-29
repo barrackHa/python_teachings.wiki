@@ -52,7 +52,6 @@ if <condition>:
         <other code>
 else:
     <other code>
-    <code>
     if <condition>:
         <code>
     else:
